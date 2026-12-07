@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#112A22" />
+  <title>Hadiya &amp; Jaseem Jaleel — Wedding Invitation</title>
+  <meta
+    name="description"
+    content="In the Name of Allah, You are warmly invited to celebrate the Nikah &amp; Wedding of Hadiya &amp; Jaseem Jaleel on Friday, 15 January 2027 at 12:30 PM at Hayath Auditorium."
+  />
+
+  <!-- WhatsApp & Social Sharing Preview (Open Graph) -->
+  <!-- Note: When deploying live (Netlify / Vercel / GitHub Pages), update og:url and og:image to your full https:// domain URL so WhatsApp renders the preview image. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hadiya &amp; Jaseem Jaleel" />
+  <meta property="og:title" content="Hadiya &amp; Jaseem Jaleel — Wedding Invitation" />
+  <meta
+    property="og:description"
+    content="15 January 2027 • 12:30 PM • Hayath Auditorium. Tap to open our sacred digital invitation."
+  />
+  <meta property="og:image" content="assets/images/couple-nikah.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="900" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hadiya &amp; Jaseem Jaleel — Wedding Invitation" />
+  <meta
+    name="twitter:description"
+    content="15 January 2027 • 12:30 PM • Hayath Auditorium"
+  />
+  <meta name="twitter:image" content="assets/images/couple-nikah.jpg" />
+
+  <!-- Preload Hero Artwork for Fast Mobile Loading -->
+  <link rel="preload" as="image" href="assets/images/couple-hero.jpg" />
+
+  <!-- Premium Editorial & Arabic Calligraphy Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Ovo&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-locked">
+  <!-- Ambient Golden Sparkles & Celebration Petal Canvas -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========================================================================
+       1. OPENING INVITATION COVER (TAP TO OPEN)
+       ======================================================================== -->
+  <div id="cover-overlay" class="cover-overlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation Cover">
+    <div class="cover-pattern" aria-hidden="true"></div>
+
+    <!-- Ornamental Islamic Arch Frame -->
+    <div class="cover-frame">
+      <div class="cover-arch-border" aria-hidden="true">
+        <svg viewBox="0 0 360 620" preserveAspectRatio="none" class="arch-svg">
+          <defs>
+            <linearGradient id="goldStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#9C7428" />
+              <stop offset="35%" stop-color="#F7E3A6" />
+              <stop offset="65%" stop-color="#C59B43" />
+              <stop offset="100%" stop-color="#F7E3A6" />
+            </linearGradient>
+          </defs>
+          <!-- Outer Moorish Arch -->
+          <path
+            d="M20,600 L20,180 Q20,65 180,20 Q340,65 340,180 L340,600 Z"
+            fill="none"
+            stroke="url(#goldStrokeGrad)"
+            stroke-width="1.4"
+            opacity="0.7"
+          />
+          <!-- Inner Fine Arch -->
+          <path
+            d="M30,590 L30,185 Q30,78 180,34 Q330,78 330,185 L330,590 Z"
+            fill="none"
+            stroke="url(#goldStrokeGrad)"
+            stroke-width="0.7"
+            opacity="0.45"
+          />
+        </svg>
+      </div>
+
+      <div class="cover-content">
+        <!-- Islamic Crescent & 8-Pointed Star Emblem -->
+        <div class="cover-crescent" aria-hidden="true">
+          <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+            <path
+              d="M27.5 8.5C19.6 9.6 13.5 16.4 13.5 24.6C13.5 33.6 20.8 40.9 29.8 40.9C33.4 40.9 36.7 39.7 39.4 37.7C37.5 38.4 35.4 38.8 33.2 38.8C24.5 38.8 17.5 31.8 17.5 23.1C17.5 16.8 21.2 11.3 26.6 8.8C26.9 8.7 27.2 8.6 27.5 8.5Z"
+              fill="url(#goldStrokeGrad)"
+            />
+            <path
+              d="M34 15L35.3 18.2L38.5 19.5L35.3 20.8L34 24L32.7 20.8L29.5 19.5L32.7 18.2L34 15Z"
+              fill="#F7E3A6"
+            />
+          </svg>
+        </div>
+
+        <p class="arabic-bismillah gold-shimmer-text" id="cover-bismillah" lang="ar" dir="rtl">
+          بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+        </p>
+        <p class="cover-pretitle" id="cover-pretitle">You Are Cordially Invited To The Wedding Of</p>
+
+        <div class="cover-names">
+          <h1 class="cover-couple gold-shimmer-text" id="cover-couple-names">
+            <span id="cover-bride">Hadiya</span>
+            <span class="cover-amp">&amp;</span>
+            <span id="cover-groom">Jaseem Jaleel</span>
+          </h1>
+        </div>
+
+        <p class="cover-date-pill" id="cover-date-preview">15 • 01 • 2027</p>
+
+        <!-- Interactive Wax-Seal / Golden Crest Tap Button -->
+        <button id="open-invitation-btn" class="open-seal-btn" type="button" aria-label="Tap to open wedding invitation">
+          <span class="seal-pulse-ring" aria-hidden="true"></span>
+          <span class="seal-inner">
+            <span class="seal-monogram" id="cover-monogram">H &amp; J</span>
+            <span class="seal-label" id="cover-tap-label">Tap to Open</span>
+          </span>
+        </button>
+
+        <p class="cover-hint" id="cover-hint">With Blessings &amp; Duas</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       FLOATING BACKGROUND MUSIC CONTROLLER
+       ======================================================================== -->
+  <button
+    id="music-toggle"
+    class="music-fab is-hidden"
+    type="button"
+    aria-label="Toggle background music"
+    aria-pressed="false"
+  >
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </span>
+    <span class="music-label" id="music-status-label">Music</span>
+  </button>
+
+  <!-- Hidden Custom Audio Element (used if config.music.src is provided) -->
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- ========================================================================
+       MAIN MOBILE-FIRST DIGITAL INVITATION CANVAS
+       ======================================================================== -->
+  <main id="invitation-main" class="invitation-shell" aria-hidden="true">
+    <!-- 2. HERO & COUPLE NAME SECTION -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-top-ornament reveal-on-scroll">
+        <p class="arabic-bismillah-dark" id="hero-bismillah" lang="ar" dir="rtl">
+          بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+        </p>
+        <p class="eyebrow" id="hero-subtitle">In the Name of Allah, the Most Gracious, the Most Merciful</p>
+      </div>
+
+      <div class="hero-titles reveal-on-scroll">
+        <p class="nikah-kicker" id="hero-nikah-title">THE NIKAH CEREMONY OF</p>
+        <h2 class="couple-display gold-shimmer-dark">
+          <span id="hero-bride">Hadiya</span>
+          <span class="amp-italic">&amp;</span>
+          <span id="hero-groom">Jaseem Jaleel</span>
+        </h2>
+        <p class="hero-tagline" id="hero-tagline">Two Souls • One Destiny • Written by Allah</p>
+      </div>
+
+      <!-- Illustrated Couple Arch Portrait -->
+      <div class="hero-arch-card reveal-on-scroll">
+        <div class="gold-shine-border">
+          <div class="arch-photo-frame">
+            <img
+              id="hero-photo"
+              src="assets/images/couple-hero.jpg"
+              alt="Illustrated Muslim couple under a golden floral arch"
+              class="arch-photo"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="photo-sheen" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smooth Scroll Indicator -->
+      <a href="#message-section" class="scroll-indicator reveal-on-scroll" aria-label="Scroll down to invitation message">
+        <span class="scroll-text">Scroll Down</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span class="scroll-chevron" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Ornamental Islamic Divider -->
+    <div class="islamic-divider reveal-on-scroll" aria-hidden="true">
+      <span class="divider-line"></span>
+      <svg class="divider-star" width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" stroke="#C59B43" stroke-width="1.2" />
+        <circle cx="12" cy="12" r="2.2" fill="#C59B43" />
+      </svg>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- 3. QURANIC VERSE & EMOTIONAL INVITATION MESSAGE -->
+    <section class="section message-section" id="message-section">
+      <div class="ayah-card reveal-on-scroll">
+        <p class="ayah-arabic" id="msg-quran-arabic" lang="ar" dir="rtl">
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+        </p>
+        <p class="ayah-translation" id="msg-quran-translation">
+          “And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.”
+        </p>
+        <p class="ayah-ref" id="msg-quran-ref">Surah Ar-Rum • 30:21</p>
+      </div>
+
+      <div class="emotional-letter reveal-on-scroll">
+        <h3 class="letter-greeting" id="msg-greeting">Dear Family &amp; Loved Ones,</h3>
+        <div id="msg-paragraphs" class="letter-body"></div>
+
+        <div class="dua-box">
+          <p class="dua-arabic-translit" id="msg-dua-quote">
+            BarakAllahu Lakuma wa Baraka ‘Alaikuma wa Jama‘a Bainakuma fi Khair
+          </p>
+          <p class="dua-meaning" id="msg-dua-translation">
+            May Allah bless you both, shower His blessings upon you, and unite you together in goodness.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SCRATCH-TO-REVEAL DATE SECTION -->
+    <section class="section scratch-section" id="scratch-section">
+      <div class="section-header reveal-on-scroll">
+        <p class="eyebrow" id="scratch-eyebrow">Save The Date</p>
+        <h3 class="section-title gold-shimmer-dark" id="scratch-title">Reveal Our Special Day</h3>
+        <p class="scratch-instruction" id="scratch-instruction">
+          ✦ Scratch the golden seal to reveal the date ✦
+        </p>
+      </div>
+
+      <div class="scratch-card-wrap reveal-on-scroll" id="scratch-wrapper">
+        <!-- Revealed Content Underneath -->
+        <div class="scratch-underlay" id="scratch-underlay">
+          <p class="revealed-badge" id="scratch-revealed-badge">Alhamdulillah • Mark Your Calendar</p>
+
+          <div class="date-medallions">
+            <div class="medallion">
+              <span class="medallion-label">Day</span>
+              <span class="medallion-value" id="scratch-day">15</span>
+            </div>
+            <div class="medallion-sep" aria-hidden="true">✦</div>
+            <div class="medallion">
+              <span class="medallion-label">Month</span>
+              <span class="medallion-value" id="scratch-month">01</span>
+            </div>
+            <div class="medallion-sep" aria-hidden="true">✦</div>
+            <div class="medallion">
+              <span class="medallion-label">Year</span>
+              <span class="medallion-value" id="scratch-year">2027</span>
+            </div>
+          </div>
+
+          <p class="revealed-subtext" id="scratch-revealed-subtext">
+            Friday, 15 January 2027 • 12:30 PM
+          </p>
+          <p class="hijri-note" id="scratch-hijri-note">Rajab 1448 AH (InshaAllah)</p>
+        </div>
+
+        <!-- Gold Foil Scratch Canvas -->
+        <canvas id="scratch-canvas" class="scratch-canvas" aria-label="Scratch off golden foil to reveal the wedding date"></canvas>
+      </div>
+
+      <div class="scratch-actions reveal-on-scroll">
+        <button id="reveal-fallback-btn" class="ghost-gold-btn" type="button">
+          <span id="reveal-fallback-text">Tap to Reveal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 5. COUNTDOWN TIMER SECTION -->
+    <section class="section countdown-section" id="countdown-section">
+      <div class="velvet-panel reveal-on-scroll">
+        <p class="eyebrow-gold" id="countdown-eyebrow">Counting Down The Moments</p>
+        <h3 class="velvet-title gold-shimmer-text" id="countdown-title">The Celebration Begins In</h3>
+
+        <div class="countdown-grid" id="countdown-grid" role="timer" aria-live="polite">
+          <div class="time-cell">
+            <span class="time-num" id="cd-days">00</span>
+            <span class="time-unit">Days</span>
+          </div>
+          <div class="time-cell">
+            <span class="time-num" id="cd-hours">00</span>
+            <span class="time-unit">Hours</span>
+          </div>
+          <div class="time-cell">
+            <span class="time-num" id="cd-minutes">00</span>
+            <span class="time-unit">Minutes</span>
+          </div>
+          <div class="time-cell">
+            <span class="time-num" id="cd-seconds">00</span>
+            <span class="time-unit">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-completed is-hidden" id="countdown-completed">
+          Alhamdulillah • Our Forever Has Begun!
+        </p>
+
+        <div class="velvet-date-footer">
+          <span id="cd-date-pill">15 January 2027</span>
+          <span class="dot-sep" aria-hidden="true">•</span>
+          <span id="cd-time-pill">12:30 PM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COUPLE PHOTO STORY SECTION -->
+    <section class="section story-section" id="story-section">
+      <div class="section-header reveal-on-scroll">
+        <p class="eyebrow" id="story-subtitle">United by Qadr, Guided by Dua</p>
+        <h3 class="section-title gold-shimmer-dark" id="story-title">Together In Faith</h3>
+      </div>
+
+      <div class="story-card reveal-on-scroll">
+        <div class="gold-shine-border">
+          <div class="story-photo-wrap">
+            <img
+              id="story-photo"
+              src="assets/images/couple-dua.jpg"
+              alt="Illustrated Muslim couple making wedding dua in a lantern-lit garden"
+              class="story-photo"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+        <p class="story-caption" id="story-caption">
+          Written in the heavens long before our paths ever crossed — walking forward together in tranquility, modesty, and grace.
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. ILLUSTRATED GALLERY SECTION -->
+    <section class="section gallery-section" id="gallery-section">
+      <div class="section-header reveal-on-scroll">
+        <p class="eyebrow" id="gallery-eyebrow">Illustrated Moments</p>
+        <h3 class="section-title gold-shimmer-dark" id="gallery-title">A Glimpse of Forever</h3>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Populated dynamically from config.js -->
+      </div>
+    </section>
+
+    <!-- 8. VENUE & LOCATION SECTION -->
+    <section class="section venue-section" id="venue-section">
+      <div class="venue-arch-card reveal-on-scroll">
+        <div class="venue-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+            <path
+              d="M18 3C12.2 3 7.5 7.7 7.5 13.5C7.5 21.4 18 33 18 33C18 33 28.5 21.4 28.5 13.5C28.5 7.7 23.8 3 18 3ZM18 17.5C15.8 17.5 14 15.7 14 13.5C14 11.3 15.8 9.5 18 9.5C20.2 9.5 22 11.3 22 13.5C22 15.7 20.2 17.5 18 17.5Z"
+              stroke="#E7C97B"
+              stroke-width="1.5"
+            />
+          </svg>
+        </div>
+
+        <p class="eyebrow-gold" id="venue-section-title">The Venue</p>
+        <h3 class="venue-name gold-shimmer-text" id="venue-name">Hayath Auditorium</h3>
+
+        <div class="venue-meta">
+          <p class="venue-date-time" id="venue-date-full">Friday, 15 January 2027</p>
+          <p class="venue-timing" id="venue-timing-note">Nikah &amp; Celebration • 12:30 PM Onwards</p>
+          <p class="venue-address" id="venue-address">
+            Join us at Hayath Auditorium as we begin our blessed journey together.
+          </p>
+        </div>
+
+        <a
+          id="venue-map-btn"
+          href="https://maps.app.goo.gl/dnxbEZ7m8BHBb9rN6"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gold-cta-btn"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"
+              fill="currentColor"
+            />
+          </svg>
+          <span id="venue-map-btn-text">View Location on Google Maps</span>
+        </a>
+
+        <div class="venue-secondary-actions">
+          <button id="add-calendar-btn" class="outline-gold-btn" type="button">
+            <span id="calendar-btn-text">Add to Calendar</span>
+          </button>
+          <button id="whatsapp-share-btn" class="outline-gold-btn" type="button">
+            <span id="whatsapp-btn-text">Share on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="invitation-footer reveal-on-scroll">
+      <div class="islamic-divider compact" aria-hidden="true">
+        <span class="divider-line"></span>
+        <svg class="divider-star" width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" stroke="#C59B43" stroke-width="1.2" />
+        </svg>
+        <span class="divider-line"></span>
+      </div>
+      <p class="footer-note" id="footer-note">
+        We look forward to celebrating with your prayers and presence.
+      </p>
+      <p class="footer-signature gold-shimmer-dark" id="footer-signature">
+        With Love &amp; Duas — Hadiya &amp; Jaseem Jaleel
+      </p>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       LIGHTBOX MODAL FOR GALLERY ILLUSTRATIONS
+       ======================================================================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Gallery Image Preview" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close gallery preview">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
